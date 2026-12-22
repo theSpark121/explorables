@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A clear, evidence-based look at the search for life beyond Earth—and what we know so far.">
+    <title>Are We Alone in the Universe?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header class="top">
+            <div class="brand">hackclub explorables</div>
+            <nav aria-label="Main navigation"><a href="#scale">The scale</a><a href="#worlds">Other worlds</a><a href="#search">The search</a><a href="#answer">The answer</a></nav>
+        </header>
+        <main>
+            <section class="hero">
+                <div>
+                    <div class="eyebrow">One planet. An almost endless universe.</div>
+                    <h1>Are we <span>alone</span> ?</h1>
+                    <p class="lead">There are billions of stars and many planets beyond our solar system. Earth is the only world known to host life. Could life exist elsewhere?</p>
+                    <div class="actions"><a class="btn primary" href="#answer">Make your call ↓</a><a class="btn"
+                            href="#scale">Explore the odds</a></div>
+                    <p class="small hero-note">A question at the meeting point of astronomy, biology and imagination.</p>
+                </div>
+                <div class="universe-art" role="img" aria-label="An illustration of stars drifting across a dark sky"><canvas id="stars" aria-hidden="true"></canvas>
+                    <div class="art-label">A tiny window into a very large universe</div>
+                </div>
+            </section>
+            <section class="section" id="scale">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">01 / Cosmic scale</div>
+                        <h2>Try to picture<br>the numbers.</h2>
+                    </div>
+                    <p class="sub">The universe is not just big. It is difficult for a human mind to intuitively imagine
+                        how big.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="number">OBSERVABLE UNIVERSE</div>
+                        <div class="stat">100s of billions+</div>
+                        <h3>galaxies?</h3>
+                        <p>The observable universe contains at least hundreds of billions of galaxies. Each galaxy can contain billions of stars; the exact total is still being refined.</p>
+                    </article>
+                    <article class="card">
+                        <div class="number">OUR GALAXY</div>
+                        <div class="stat">100–400B</div>
+                        <h3>stars in the Milky Way</h3>
+                        <p>Planets orbiting other stars are called exoplanets. Astronomers have confirmed thousands, and evidence suggests planets are common around stars.</p>
+                    </article>
+                    <article class="card">
+                        <div class="number">THE BIG QUESTION</div>
+                        <div class="stat">1</div>
+                        <h3>confirmed living world</h3>
+                        <p>Every confirmed example of life is on Earth. This tells us what we have observed—not whether life exists elsewhere.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="section" id="life">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">What are we looking for?</div>
+                        <h2>Life could be simple.<br>Intelligence is another question.</h2>
+                    </div>
+                    <p class="sub">“Life beyond Earth” does not have to mean little green people. Scientists search for evidence in stages.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="number">1 / LIFE</div>
+                        <h3>Microbes or simple organisms</h3>
+                        <p>On Earth, life ranges from single cells to complex organisms. If life began independently elsewhere, simple forms may be the first we detect.</p>
+                    </article>
+                    <article class="card">
+                        <div class="number">2 / HABITABILITY</div>
+                        <h3>Conditions that could support life</h3>
+                        <p>Liquid water, useful chemistry and an energy source are promising clues. A planet in the “habitable zone” may allow liquid water on its surface, but that alone does not make it inhabited.</p>
+                    </article>
+                    <article class="card">
+                        <div class="number">3 / INTELLIGENCE</div>
+                        <h3>Technology we might detect</h3>
+                        <p>Radio signals or other technosignatures could hint at technology. No confirmed signal from extraterrestrial intelligence has been found.</p>
+                    </article>
+                </div>
+                <p class="note"><strong>Important distinction:</strong> A potentially habitable world is not proof of life, and finding life would not automatically mean finding intelligent life.</p>
+            </section>
+            <section class="section" id="worlds">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">02 / Worlds beyond</div>
+                        <h2>Somewhere out there,<br>could a world be alive?</h2>
+                    </div>
+                    <p class="sub">Some nearby worlds may have ingredients that life needs. Explore why they interest scientists—and why none is confirmed to host life.</p>
+                </div>
+                <div class="control-row" id="planetChoices"><button class="chip active" data-planet="rocky">Rocky
+                        world</button><button class="chip" data-planet="ocean">Ocean world</button><button class="chip"
+                        data-planet="ice">Icy moon</button></div>
+                <div class="planet-panel">
+                    <div class="planet-visual">
+                        <div class="planet" id="planetOrb"></div>
+                    </div>
+                    <div class="planet-copy">
+                        <div class="eyebrow" id="planetTag">A familiar starting point</div>
+                        <h3 id="planetTitle">A rocky planet</h3>
+                        <p id="planetText">A solid surface, a stable energy source and the right chemistry could create
+                            promising conditions. But “habitable” does not mean “inhabited”.</p>
+                        <div class="small" id="planetNote">Possibility is not evidence.</div>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="search">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">03 / The silence</div>
+                        <h2>If the universe is full of life…<br>why haven't we heard it?</h2>
+                    </div>
+                    <p class="sub">If intelligent life is common, why have we not found clear evidence? This question is known as the Fermi paradox. It is a puzzle, not proof that aliens exist or do not exist.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="number">A / DISTANCE</div>
+                        <h3>Too far apart</h3>
+                        <p>Even signals travelling at light speed can take thousands of years to cross the distances
+                            between stars.</p>
+                    </article>
+                    <article class="card">
+                        <div class="number">B / TIMING</div>
+                        <h3>Wrong moment</h3>
+                        <p>Civilisations may not exist at the same time. A signal could pass before anyone is listening.
+                        </p>
+                    </article>
+                    <article class="card">
+                        <div class="number">C / THE UNKNOWN</div>
+                        <h3>We may be looking wrong</h3>
+                        <p>We have searched only a small part of the sky, for a short time, using a limited range of methods. Other life may also be difficult to detect.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="section" id="answer">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">04 / So, are we alone?</div>
+                        <h2>The honest answer:<br>we do not know.</h2>
+                    </div>
+                    <p class="sub">Life beyond Earth is scientifically possible, but no extraterrestrial life has been confirmed. We have neither proof that we are alone nor proof that we are not.</p>
+                </div>
+                <p class="answer-copy">The search is active: researchers study distant planets, look for possible chemical signs of life, explore promising places in our own solar system, and listen for signals. Each clue needs careful checking because non-living processes can sometimes produce similar signs. A discovery will need strong, repeatable evidence.</p>
+                <div class="question">
+                    <h3>What is your best guess?</h3>
+                    <p class="small">Choose a view, then remember: a guess is not evidence.</p>
+                    <div class="answers" id="beliefs"><button data-answer="not-alone">No, prob not</button><button
+                            data-answer="alone">Yes, possibly</button><button data-answer="unsure">We don't know
+                            yet</button></div>
+                    <div class="feedback" id="beliefFeedback" aria-live="polite">Your answer will appear here.</div>
+                </div>
+                <div class="card listening-card">
+                    <div class="signal">
+                        <div class="pulse"></div>
+                        <div>
+                            <div class="number">LISTENING MODE</div>
+                            <h3 class="listening-title">The search continues.</h3>
+                            <p>New observations can improve our understanding, but extraordinary claims require independently checked evidence.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section references" id="references">
+                <div class="eyebrow">Explore further</div>
+                <h2>starting points</h2>
+                <ul>
+                    <li><a href="https://science.nasa.gov/exoplanets/" target="_blank" rel="noopener noreferrer">NASA: Exoplanets</a> — planets beyond our solar system and how they are found.</li>
+                    <li><a href="https://astrobiology.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Astrobiology</a> — the study of life in the universe and the conditions that might support it.</li>
+                    <li><a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener noreferrer">NASA: Solar System</a> — worlds such as Mars and icy moons that scientists investigate.</li>
+                </ul>
+            </section>
+        </main>
+        <footer>
+            <span>hackclub explorable</span>
+            <span>curiosity begins the search and evidence guides the answer.</span>
+        </footer>
+    </div>
+    <script>
+        const canvas = document.getElementById('stars'), ctx = canvas.getContext('2d'); let stars = [];
+        function resize() { const r = canvas.getBoundingClientRect(), d = devicePixelRatio || 1; canvas.width = r.width * d; canvas.height = r.height * d; ctx.setTransform(d, 0, 0, d, 0, 0); stars = Array.from({ length: 180 }, () => ({ x: Math.random() * r.width, y: Math.random() * r.height, r: Math.random() * 1.5 + .2, a: Math.random() * .7 + .2, s: Math.random() * .35 + .05 })); }
+        function draw() { const w = canvas.clientWidth, h = canvas.clientHeight; ctx.clearRect(0, 0, w, h); for (const s of stars) { s.y += s.s; if (s.y > h) s.y = 0; ctx.globalAlpha = s.a; ctx.fillStyle = '#d9e9ff'; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill() } ctx.globalAlpha = 1; requestAnimationFrame(draw) } resize(); new ResizeObserver(resize).observe(canvas); draw();
+        const planets = { rocky: { tag: 'A familiar starting point', title: 'A rocky planet', text: 'A solid surface, a stable energy source and the right chemistry could create promising conditions. But “habitable” does not mean “inhabited”.', note: 'Possibility is not evidence.', color: 'radial-gradient(circle at 30% 28%,#d6b77c,#876a53 45%,#283c55 75%)' }, ocean: { tag: 'Life as we barely know it', title: 'An ocean world', text: 'A deep global ocean could hold liquid water beneath ice. Could chemistry near the seafloor provide energy for living systems?', note: 'Water is important — but not enough on its own.', color: 'radial-gradient(circle at 30% 28%,#a4e4e8,#237d9b 45%,#102b4a 75%)' }, ice: { tag: 'Hidden habitats', title: 'An icy moon', text: 'Some moons may hide oceans beneath frozen crusts. Tidal heating could keep water liquid, far from the warmth of a star.', note: 'A world can be promising without looking like Earth.', color: 'radial-gradient(circle at 30% 28%,#f2f2e8,#9eb9c9 48%,#43566c 78%)' } };
+        document.querySelectorAll('[data-planet]').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('[data-planet]').forEach(x => x.classList.remove('active')); b.classList.add('active'); const p = planets[b.dataset.planet]; planetTag.textContent = p.tag; planetTitle.textContent = p.title; planetText.textContent = p.text; planetNote.textContent = p.note; planetOrb.style.background = p.color; }));
+        document.querySelectorAll('[data-answer]').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('[data-answer]').forEach(x => x.classList.remove('selected')); b.classList.add('selected'); const messages = { 'not-alone': 'A reasonable possibility: the number of planets is enormous. But we have not found confirmed evidence of life beyond Earth.', 'alone': 'It is possible — but absence of evidence is not evidence of absence. Our search is still limited.', 'unsure': 'The most scientifically careful answer: we do not know. Keep the question open.' }; beliefFeedback.textContent = messages[b.dataset.answer]; }));
+    </script>
+</body>
+
+</html>
